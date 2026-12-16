@@ -2,8 +2,8 @@
 Changelog for package omni_base_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.16.2 (2026-12-16)
+-------------------
 * adding gz topic bridge to match the plugin in OB_robot for public sim
 * Contributors: francescodorazio
 
