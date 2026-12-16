@@ -2,6 +2,11 @@
 Changelog for package omni_base_gazebo
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* adding gz topic bridge to match the plugin in OB_robot for public sim
+* Contributors: francescodorazio
+
 2.16.1 (2026-11-19)
 -------------------
 * Bump cmake_minimum_required to 3.10
